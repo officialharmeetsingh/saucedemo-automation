@@ -1,0 +1,12 @@
+{
+    "name": "saucedemo-automation",
+    "version": "1.0.0",
+    "description": "Playwright POM framework for Sauce Demo",
+    "main": "index.js",
+    "scripts": {
+        "test": "npx playwright test"
+    },
+    "devDependencies": {
+        "@playwright/test": "^1.41.0"
+    }
+}
